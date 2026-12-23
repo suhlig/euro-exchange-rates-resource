@@ -6,7 +6,7 @@ toolchain go1.27.5
 
 require (
 	github.com/onsi/ginkgo/v2 v2.39.1
-	github.com/onsi/gomega v1.46.0
+	github.com/onsi/gomega v1.47.1
 	github.com/suhlig/concourse-resource-go v0.1.0
 )
 
